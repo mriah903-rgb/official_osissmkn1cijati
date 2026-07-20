@@ -1,0 +1,61 @@
+body{  
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: skyblue;
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center; /* tengah horizontal */
+    align-items: center; 
+
+}
+
+.registrasi-card {
+    width: 380px;
+    background: rgb(236, 236, 245);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    align-items: center;
+    
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 16px;
+    color: black;
+
+    
+}
+h2{
+    color: #2696e6;
+}
+
+
+
+input {
+    width:90%;
+    padding: 10px;
+    margin-top: 4px;
+    margin-bottom: 4%x;
+    margin-right: 3px;
+    margin-left: 3px;
+    border: 2px solid #2696e6;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: rgb(125, 127, 241);
+    color: rgb(233, 233, 237);
+    border: none;/*menghilangkan tepi garis di border*/
+    border-radius: 8px;
+}
+
+
+
+

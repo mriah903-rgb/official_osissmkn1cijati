@@ -1,0 +1,36 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+ .nav-pills .nav-link.active {
+    background-color: #83bbf7;
+    color: #00080f;
+    }
+
+
+.btn{
+    background-color: #83bbf7;
+    color: black;
+}
+    
+    .nav-pills .nav-link:not(.active):hover {
+        background-color: #83bbf7;
+        border-radius: 100px;
+    }
+  
+    
+   .bg-custom-dark {
+            background-color: #83bbf7;
+        }
+        .social-btn {
+            width: 35px;
+            height: 35px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(1, 20, 37);
+          
+        }
+        .btn-facebook { background-color: #3b5998; }
+        .btn-instagram { background-color: #e1306c; }
+        .btn-youtube { background-color: #ff0000; }
+   
+
+    
